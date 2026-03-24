@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist - Neutralização</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f7fa;
+        color: #1e293b;
+        margin: 0;
+        padding: 15px;
+        line-height: 1.5;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        border-left: 5px solid #2563eb;
+        padding-left: 8px;
+    }
+
+    .bloco {
+        background: #ffffff;
+        padding: 15px;
+        border-radius: 12px;
+        margin-bottom: 15px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    label {
+        display: flex;
+        align-items: center;
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    input[type="checkbox"] {
+        transform: scale(1.4);
+        margin-right: 10px;
+    }
+
+    .obs {
+        font-size: 14px;
+        margin-top: 10px;
+        background: #f1f5f9;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .param {
+        font-size: 15px;
+        font-weight: bold;
+        margin-top: 8px;
+    }
+
+    ul {
+        padding-left: 18px;
+    }
+
+    li {
+        margin-bottom: 5px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1>CHECK LIST – RETOMADA DA NEUTRALIZAÇÃO</h1>
+
+<div class="bloco">
+<h2>1. INÍCIO DO PROCESSO</h2>
+
+<label><input type="checkbox"> Analisar acidez do óleo degomado</label>
+<label><input type="checkbox"> Colocar sistema em PRODUÇÃO no supervisório</label>
+<label><input type="checkbox"> Habilitar M-3 (ácido fosfórico – P-5a)</label>
+<label><input type="checkbox"> Habilitar M-7 (soda cáustica – P-9)</label>
+<label><input type="checkbox"> Abrir água de diluição (FTI-7)</label>
+
+<div class="obs">
+<b>Observação:</b> Ajustar dosagem conforme acidez do óleo degomado.
+</div>
+
+</div>
+
+<div class="bloco">
+<h2>2. AJUSTES OPERACIONAIS</h2>
+
+<label><input type="checkbox"> Conferir centrífuga S-11 em operação</label>
+<label><input type="checkbox"> Abrir saída de borra para T-12</label>
+<label><input type="checkbox"> Ajustar contrapressão gradualmente</label>
+
+<div class="param">Máximo: 4,5 kg</div>
+
+<div class="obs">
+Evitar quebra de selo líquido.
+</div>
+
+</div>
+
+<div class="bloco">
+<h2>3. CONTROLE DE QUALIDADE</h2>
+
+<label><input type="checkbox"> Coletar amostra do processo</label>
+
+<div class="param">Sabões: &lt; 250 ppm</div>
+<div class="param">Acidez: &lt; 0,5</div>
+
+<div class="obs">
+<b>Ações corretivas:</b>
+<ul>
+<li>Sabões altos: ajustar soda e/ou água</li>
+<li>Acidez alta: aumentar soda</li>
+<li>Fora de padrão: recalcular neutralização</li>
+</ul>
+</div>
+
+</div>
+
+<div class="bloco">
+<h2>4. TRANSIÇÃO PARA PRODUÇÃO</h2>
+
+<label><input type="checkbox"> Abrir linha para M-014</label>
+<label><input type="checkbox"> Fechar linha para TQ-302</label>
+<label><input type="checkbox"> Habilitar M-14 (sílica)</label>
+<label><input type="checkbox"> Confirmar produção contínua</label>
+
+</div>
+
+<div class="bloco">
+<h2>5. OBSERVAÇÕES OPERACIONAIS</h2>
+
+<ul>
+<li>Garantir fluxo contínuo antes da soda</li>
+<li>Não iniciar com contrapressão elevada</li>
+<li>Monitorar centrífuga</li>
+<li>Validar qualidade antes da liberação</li>
+</ul>
+
+</div>
+
+</body>
+</html>
